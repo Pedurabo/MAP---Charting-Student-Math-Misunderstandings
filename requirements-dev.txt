@@ -1,0 +1,50 @@
+# Development dependencies for MAP Competition
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.8.0
+pytest-xdist>=3.0.0
+pytest-html>=3.1.0
+pytest-json-report>=1.5.0
+
+# Code Quality
+flake8>=5.0.0
+black>=22.0.0
+isort>=5.10.0
+mypy>=1.0.0
+bandit>=1.7.0
+pylint>=2.15.0
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
+myst-parser>=0.18.0
+
+# Development Tools
+pre-commit>=2.20.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=6.4.0
+
+# Debugging
+ipdb>=0.13.0
+debugpy>=1.6.0
+
+# Type Checking
+types-requests>=2.28.0
+types-PyYAML>=6.0.0
+
+# Security Tools
+safety>=2.3.0
+bandit>=1.7.0
+semgrep>=1.0.0
+
+# Performance
+memory-profiler>=0.60.0
+line-profiler>=3.5.0
+
+# Additional Development
+rich>=12.0.0
+click>=8.0.0
+typer>=0.6.0

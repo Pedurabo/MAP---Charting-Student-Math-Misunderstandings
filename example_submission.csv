@@ -1,0 +1,4 @@
+row_id,Category:Misconception
+100,True_Correct:NA False_Correct:NA True_Misconception:Incomplete
+101,False_Misconception:Incomplete True_Correct:NA False_Neither:NA
+102,True_Misconception:Conceptual True_Correct:NA False_Misconception:Procedural
